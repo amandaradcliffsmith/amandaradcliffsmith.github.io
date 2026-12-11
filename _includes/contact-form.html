@@ -1,0 +1,42 @@
+{% comment %}
+  Contact form in site styles. Fields come from _data/contact_form.yml and are
+  sent to the Google Form's formResponse address. With JavaScript, the message
+  is sent in the background and a thank-you note replaces the form. Without
+  it, the browser posts the form and shows Google's confirmation page.
+{% endcomment %}
+{% assign cf = site.data.contact_form %}
+<form class="contact-form" action="{{ cf.action }}" method="post" accept-charset="UTF-8" data-contact-form>
+  <input type="hidden" name="fvv" value="1">
+  <input type="hidden" name="pageHistory" value="0">
+  {% for f in cf.fields %}
+  {% capture fid %}cf-{{ forloop.index }}{% endcapture %}
+  {% if f.type == "radio" or f.type == "checkbox" %}
+  <fieldset class="contact-form__field contact-form__choices"{% if f.required and f.type == "checkbox" %} data-required-group{% endif %}>
+    <legend>{{ f.label }}{% unless f.required %} <span class="contact-form__optional">(optional)</span>{% endunless %}</legend>
+    <div class="contact-form__options">
+      {% for opt in f.options %}
+      {% assign opt_value = opt.value | default: opt %}
+      {% assign opt_label = opt.label | default: opt %}
+      <label class="contact-form__option"><input type="{{ f.type }}" name="{{ f.name }}" value="{{ opt_value }}"{% if f.required and f.type == "radio" %} required{% endif %}> <span>{{ opt_label }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  {% else %}
+  <div class="contact-form__field">
+    <label for="{{ fid }}">{{ f.label }}{% unless f.required %} <span class="contact-form__optional">(optional)</span>{% endunless %}</label>
+    {% if f.type == "textarea" %}
+    <textarea id="{{ fid }}" name="{{ f.name }}" rows="5"{% if f.required %} required{% endif %}></textarea>
+    {% else %}
+    <input id="{{ fid }}" type="{{ f.type | default: 'text' }}" name="{{ f.name }}"{% if f.autocomplete %} autocomplete="{{ f.autocomplete }}"{% endif %}{% if f.placeholder %} placeholder="{{ f.placeholder }}"{% endif %}{% if f.required %} required{% endif %}>
+    {% endif %}
+  </div>
+  {% endif %}
+  {% endfor %}
+  <button class="btn btn--yellow contact-form__submit" type="submit">Send message</button>
+  <p class="contact-form__fine">Messages are delivered through Google Forms.</p>
+</form>
+<div class="contact-form__done" role="status" tabindex="-1" hidden>
+  <h3>Thanks! Your message is on its way.</h3>
+  <p>Amanda will be in touch soon.</p>
+</div>
+<script src="{{ '/assets/js/contact-form.js' | relative_url }}" defer></script>

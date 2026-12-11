@@ -1,0 +1,72 @@
+# The Contact page form. It matches the site's look but sends each message
+# into the Google Form "Stop Math Mimicking: Contact", so responses and
+# email notifications work exactly as they do in Google Forms.
+#
+# Each field's `name` is that question's entry number in the Google Form, and
+# option values must match the Google Form's wording exactly (for example
+# "K-5" with a plain hyphen), or that answer won't be saved. If you rename,
+# add, or remove a question in Google Forms, update this file to match.
+#
+# Leave `action` empty to hide the form; Contact then points to LinkedIn.
+action: https://docs.google.com/forms/d/e/1FAIpQLScoVLq3pRsKD0xXZ0E9oQfYRHZwNR2UIzZ6hLvlt65CxCYODg/formResponse
+
+# type: text, email, textarea, radio, or checkbox. Fields without
+# `required: true` are labeled "optional". An option can be plain text, or
+# `{ label: shown on the site, value: sent to Google }`.
+fields:
+  - label: Name
+    name: entry.71258567
+    type: text
+    required: true
+    autocomplete: name
+
+  - label: Email
+    name: entry.1562882645
+    type: email
+    required: true
+    autocomplete: email
+    placeholder: you@school.org
+
+  - label: Your role
+    name: entry.1284464517
+    type: radio
+    required: true
+    options:
+      - Classroom teacher
+      - Math coach or specialist
+      - School leader
+      - District leader
+      - Other
+
+  - label: School or district
+    name: entry.776805738
+    type: text
+    autocomplete: organization
+
+  - label: Grade levels
+    name: entry.280437399
+    type: checkbox
+    options:
+      - { label: "K–5", value: "K-5" }
+      - { label: "6–8", value: "6-8" }
+      - { label: "9–12", value: "9-12" }
+
+  - label: What are you interested in?
+    name: entry.2005287566
+    type: checkbox
+    required: true
+    options:
+      - Workshop
+      - Coaching
+      - School or district partnership
+      - Speaking
+      - Something else
+
+  - label: What are you seeing in math classrooms, and what are you hoping for?
+    name: entry.1202282464
+    type: textarea
+    required: true
+
+  - label: Any timing, like an upcoming PD day?
+    name: entry.307697008
+    type: text

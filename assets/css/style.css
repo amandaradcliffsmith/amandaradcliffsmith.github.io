@@ -1067,6 +1067,113 @@ a:hover {
   outline-color: var(--yellow);
 }
 
+.contact-form__field {
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.contact-form label,
+.contact-form legend {
+  display: block;
+  margin-bottom: 0.4rem;
+  padding: 0;
+  font-weight: 600;
+}
+
+.contact-form__optional {
+  color: var(--lilac);
+  font-weight: 400;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  min-height: 3.1rem;
+  padding: 0.8rem 1rem;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: var(--cream);
+  color: var(--plum);
+  font: inherit;
+}
+
+.contact-form textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.contact-form input::placeholder {
+  color: var(--dusk);
+  opacity: 0.75;
+}
+
+.contact-form input[type="text"]:focus-visible,
+.contact-form input[type="email"]:focus-visible,
+.contact-form textarea:focus-visible {
+  border-color: var(--yellow);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.35);
+}
+
+.contact-form__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.contact-form .contact-form__option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.45rem 0.85rem 0.45rem 0.7rem;
+  border: 1px solid rgba(199, 184, 219, 0.45);
+  border-radius: 999px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.contact-form__option:has(input:checked) {
+  border-color: var(--yellow);
+  background: rgba(245, 197, 24, 0.12);
+}
+
+.contact-form__option input {
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  accent-color: var(--yellow);
+}
+
+.contact-form__submit {
+  width: 100%;
+  margin-top: 0.4rem;
+  font-size: 1.05rem;
+}
+
+.contact-form__submit:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.contact-form__fine {
+  margin: 0.9rem 0 0;
+  color: var(--lilac);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.contact-form__done h3 {
+  color: var(--yellow);
+}
+
+.contact-form__done:focus {
+  outline: none;
+}
+
 /* ---------- Sign-up ---------- */
 
 .signup__grid {

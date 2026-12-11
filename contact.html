@@ -6,31 +6,41 @@ heading: Let's talk about your math classrooms
 intro: Workshops, coaching, and school or district partnerships all start with a conversation.
 permalink: /contact/
 ---
+{% assign cf = site.data.contact_form %}
+{% assign has_form = false %}
+{% if cf and cf.action and cf.action != "" %}{% assign has_form = true %}{% endif %}
 <section class="band band--grid" aria-labelledby="contact-title">
   <div class="container split">
     <div class="prose">
-      <h2>What to include</h2>
-      <p>A few details help shape a useful first conversation:</p>
+      <h2>Start the conversation</h2>
+      <p>Tell {{ site.founder.title }} {{ site.founder.name }} a little about your school or district and what you're seeing in math classrooms. A few sentences is plenty.</p>
+      <p>Ways to work together:</p>
       <ul class="checks">
-        <li>Your school or district, and your role</li>
-        <li>The grade levels you're thinking about</li>
-        <li>What you're seeing in math classrooms right now</li>
-        <li>What you're hoping for: a workshop, coaching, or something bigger</li>
-        <li>Any timing, like an upcoming PD day</li>
+        <li>Workshops for a PD day, department, or grade-level team</li>
+        <li>Coaching for teachers, teams, and math coaches</li>
+        <li>School and district partnerships</li>
+        <li>Speaking at conferences and events</li>
       </ul>
+      <p>Every engagement is shaped to your goals, so pricing starts with a quick quote. <a href="{{ '/workshops/' | relative_url }}#formats-title">See formats and timing →</a></p>
+      {% if has_form and site.links.linkedin and site.links.linkedin != "" %}
+      <p class="muted">Prefer LinkedIn? <a href="{{ site.links.linkedin }}" rel="noopener">Message Amanda there →</a></p>
+      {% endif %}
     </div>
     <div class="contact-panel">
       <h2 id="contact-title">Get in touch</h2>
-      {% if site.contact_email and site.contact_email != "" %}
-      <p>Email {{ site.founder.title }} {{ site.founder.name }} directly and you'll hear back soon.</p>
+      {% if has_form %}
+      {% include contact-form.html %}
+      {% elsif site.contact_email and site.contact_email != "" %}
+      <p>Email Amanda directly and you'll hear back soon.</p>
       <p><a class="btn btn--yellow" href="mailto:{{ site.contact_email }}?subject=Stop%20Math%20Mimicking%20inquiry">Email {{ site.contact_email }}</a></p>
+      <p>{% include note.html text="a quick note is plenty" tone="lilac" %}</p>
       {% else %}
-      <p>Direct contact details are on their way.{% if site.links.linkedin and site.links.linkedin != "" %} For now, the fastest way to reach {{ site.founder.title }} {{ site.founder.name }} is on LinkedIn.{% endif %}</p>
+      <p>Direct contact details are on their way.{% if site.links.linkedin and site.links.linkedin != "" %} For now, the fastest way to reach Amanda is on LinkedIn.{% endif %}</p>
       {% if site.links.linkedin and site.links.linkedin != "" %}
       <p><a class="btn btn--yellow" href="{{ site.links.linkedin }}" rel="noopener">Message on LinkedIn</a></p>
       {% endif %}
-      {% endif %}
       <p>{% include note.html text="a quick note is plenty" tone="lilac" %}</p>
+      {% endif %}
     </div>
   </div>
 </section>
