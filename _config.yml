@@ -11,7 +11,10 @@ lang: en-US
 
 founder:
   name: Amanda Radcliff-Smith
-  credentials: Ed.D.
+  # Shown before the name on first mention ("Dr. Amanda Radcliff-Smith").
+  title: Dr.
+  # Shown under the name on the About page. Leave empty to hide.
+  degree: Ed.D. in Educational Leadership
   # Path to a headshot, e.g. /assets/images/amanda.jpg. Leave empty to hide.
   photo: ""
 

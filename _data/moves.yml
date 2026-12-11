@@ -1,0 +1,9 @@
+# The three moves at the heart of Stop Math Mimicking, shown on the Home and
+# Workshops pages by _includes/moves.html. Edit the wording here once and
+# both pages update.
+- name: Lower the floor
+  text: Begin with a task every student can start without a procedure.
+- name: Replace the trick with a tool
+  text: Teach a strategy students can reason with and reuse.
+- name: Make it stick
+  text: Close each lesson so students can name and reuse their thinking.

@@ -22,10 +22,10 @@ permalink: /contact/
     <div class="contact-panel">
       <h2 id="contact-title">Get in touch</h2>
       {% if site.contact_email and site.contact_email != "" %}
-      <p>Email Amanda directly and you'll hear back soon.</p>
+      <p>Email {{ site.founder.title }} {{ site.founder.name }} directly and you'll hear back soon.</p>
       <p><a class="btn btn--yellow" href="mailto:{{ site.contact_email }}?subject=Stop%20Math%20Mimicking%20inquiry">Email {{ site.contact_email }}</a></p>
       {% else %}
-      <p>Direct contact details are on their way.{% if site.links.linkedin and site.links.linkedin != "" %} For now, the fastest way to reach Amanda is on LinkedIn.{% endif %}</p>
+      <p>Direct contact details are on their way.{% if site.links.linkedin and site.links.linkedin != "" %} For now, the fastest way to reach {{ site.founder.title }} {{ site.founder.name }} is on LinkedIn.{% endif %}</p>
       {% if site.links.linkedin and site.links.linkedin != "" %}
       <p><a class="btn btn--yellow" href="{{ site.links.linkedin }}" rel="noopener">Message on LinkedIn</a></p>
       {% endif %}

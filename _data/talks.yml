@@ -1,8 +1,6 @@
 # Talks, podcasts, and press. While this list is empty, the "Talks and press"
-# section on the About page stays hidden. Add entries like this one, newest first:
-#
-# - title: "From mimicking to sense-making"
-#   venue: State Math Teachers Conference
-#   year: 2026
-#   url: https://example.com/session   # optional
-[]
+# section on the About page stays hidden. Add entries newest first. Each one
+# can have a title, venue, year, and an optional url.
+- title: "From Mimickers to Mathers: Developing transferable math skills and creating math doers"
+  venue: Michigan Council of Teachers of Mathematics (MCTM) Annual Conference
+  year: 2026

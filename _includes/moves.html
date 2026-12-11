@@ -1,0 +1,10 @@
+{% comment %} The three moves, from _data/moves.yml. {% endcomment %}
+<ol class="moves">
+  {% for move in site.data.moves %}
+  <li class="move">
+    <span class="move__num" aria-hidden="true">{{ forloop.index }}</span>
+    <h3><span class="sr-only">Move {{ forloop.index }}: </span>{{ move.name }}</h3>
+    <p>{{ move.text }}</p>
+  </li>
+  {% endfor %}
+</ol>

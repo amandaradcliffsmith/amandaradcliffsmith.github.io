@@ -8,7 +8,8 @@ It's a [Jekyll](https://jekyllrb.com/) site that GitHub Pages builds and publish
 
 | To change… | Edit |
 |---|---|
-| Contact email, LinkedIn/YouTube links, founder photo | `_config.yml` (see the comments there) |
+| Founder name, title, degree, and photo; contact email; LinkedIn/YouTube links | `_config.yml` (see the comments there) |
+| The three moves (shown on Home and Workshops) | `_data/moves.yml` |
 | AWeber sign-up form (list, form ID, redirects) | `signup:` section of `_config.yml` |
 | Page new subscribers see after signing up | `thanks.html` |
 | Teacher testimonials (section appears once the list has entries) | `_data/testimonials.yml` |
@@ -19,7 +20,7 @@ It's a [Jekyll](https://jekyllrb.com/) site that GitHub Pages builds and publish
 ## Layout
 
 - `_layouts/`: `default` (header and footer), `page` (plum page hero), and `post` (articles)
-- `_includes/`: header, footer, wordmark, margin note, sign-up block, and testimonials
+- `_includes/`: header, footer, wordmark, margin note, sign-up block, testimonials, and the three moves
 - Pages: `index.html`, `about.html`, `workshops.html`, `resources.html`, `contact.html`, and `404.html`
 - `assets/css/style.css`: all styles, with brand colors and fonts as CSS variables at the top
 - `CNAME`: the custom domain for GitHub Pages; don't remove it
