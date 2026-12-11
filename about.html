@@ -35,8 +35,7 @@ permalink: /about/
     <div class="prose">
       <p class="eyebrow">The founder</p>
       {% comment %} Each word in a nowrap span, so "Radcliff-Smith" never breaks at the hyphen. {% endcomment %}
-      {% assign name_words = site.founder.name | split: " " %}
-      <h2 id="founder-title">{% if site.founder.title and site.founder.title != "" %}{{ site.founder.title }} {% endif %}{% for w in name_words %}<span class="nowrap">{{ w }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}</h2>
+      <h2 id="founder-title">{% if site.founder.title and site.founder.title != "" %}{{ site.founder.title }} {% endif %}<span class="nowrap">{{ site.founder.name | split: " " | join: '</span> <span class="nowrap">' }}</span></h2>
       {% if site.founder.degree and site.founder.degree != "" %}<p class="founder__degree">{{ site.founder.degree }}</p>{% endif %}
       <p>Amanda started in the classroom and has worked with math teachers at every stage since:</p>
       <ul class="checks">
