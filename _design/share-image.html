@@ -1,0 +1,139 @@
+<!doctype html>
+<!--
+  Source for assets/images/share.png, the 1200 × 630 preview image shown when
+  the site is shared on LinkedIn and other social sites. Folders that start
+  with an underscore aren't published, so this file stays out of the site.
+  To re-render after editing, see "Share image" in README.md.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stop Math Mimicking share image</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,700&family=Kalam&family=Source+Sans+3:wght@400;600&display=block">
+<style>
+  html, body { margin: 0; }
+  body {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background-color: #2E1A47;
+    background-image:
+      linear-gradient(rgba(199, 184, 219, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(199, 184, 219, 0.07) 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: #FFF7EE;
+    font-family: "Source Sans 3", sans-serif;
+  }
+  .left { position: absolute; left: 80px; top: 56px; width: 620px; }
+  .eyebrow {
+    margin: 0 0 22px;
+    color: #C7B8DB;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .wordmark {
+    margin: 0;
+    font-family: "Fraunces", serif;
+    font-size: 100px;
+    font-weight: 800;
+    font-variation-settings: "opsz" 144;
+    line-height: 0.93;
+    letter-spacing: -0.02em;
+  }
+  .wordmark span { display: block; }
+  .wordmark .stop { color: #F5C518; font-style: italic; font-weight: 700; }
+  .tagline { margin: 30px 0 0; font-size: 34px; font-weight: 600; line-height: 1.25; }
+  .url {
+    position: absolute;
+    left: 80px;
+    bottom: 42px;
+    color: #F5C518;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .card {
+    position: absolute;
+    right: 84px;
+    top: 118px;
+    width: 380px;
+    padding: 32px 36px 36px;
+    border-radius: 16px;
+    background-color: #FFF7EE;
+    background-image:
+      linear-gradient(rgba(43, 165, 154, 0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(43, 165, 154, 0.18) 1px, transparent 1px);
+    background-size: 22px 22px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    color: #2E1A47;
+    transform: rotate(2.5deg);
+  }
+  .card p { margin: 0; }
+  .card .label {
+    margin-bottom: 8px;
+    color: #1A7A71;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .card .problem {
+    margin-bottom: 22px;
+    font-family: "Fraunces", serif;
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .card .mimic {
+    margin-bottom: 14px;
+    color: #5A4A6E;
+    font-size: 25px;
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+  }
+  .card .sense {
+    padding-left: 14px;
+    border-left: 4px solid #2BA59A;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .note {
+    position: absolute;
+    right: 104px;
+    top: 436px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #F4A6C6;
+    font-family: "Kalam", cursive;
+    font-size: 34px;
+    line-height: 1.1;
+    transform: rotate(-3deg);
+  }
+  .note svg { width: 40px; height: 22px; margin-top: -4px; flex: none; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <p class="eyebrow">For K–12 math teachers</p>
+    <h1 class="wordmark"><span class="stop">Stop</span><span>Math</span><span>Mimicking</span></h1>
+    <p class="tagline">Stop copying steps.<br>Start making sense.</p>
+  </div>
+  <p class="url">stopmathmimicking.com</p>
+
+  <div class="card">
+    <p class="label">Ask why it works</p>
+    <p class="problem">¾ ÷ ½ = ?</p>
+    <p class="mimic">Keep, change, flip.</p>
+    <p class="sense">How many halves fit in ¾?</p>
+  </div>
+  <div class="note">
+    <svg viewBox="0 0 32 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 14 C 20 16, 9 13, 3 4 M3 4 L 4 11 M3 4 L 10 5"/></svg>
+    <span>that's sense-making</span>
+  </div>
+</body>
+</html>

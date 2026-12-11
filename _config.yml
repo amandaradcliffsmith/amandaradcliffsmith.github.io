@@ -55,6 +55,16 @@ markdown: kramdown
 permalink: /resources/:title/
 
 defaults:
+  # Preview image for links shared on LinkedIn and other sites. A page or post
+  # can set its own `image:` to override it. Source: _design/share-image.html.
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/share.png
+        width: 1200
+        height: 630
+        alt: "Stop Math Mimicking: Stop copying steps. Start making sense."
   - scope:
       path: ""
       type: posts
