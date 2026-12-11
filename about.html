@@ -30,7 +30,7 @@ permalink: /about/
 <section class="band band--white" aria-labelledby="founder-title">
   <div class="container founder{% if site.founder.photo and site.founder.photo != "" %} founder--photo{% endif %}">
     {% if site.founder.photo and site.founder.photo != "" %}
-    <img class="founder__photo" src="{{ site.founder.photo | relative_url }}" alt="{{ site.founder.name }}">
+    <img class="founder__photo" src="{{ site.founder.photo | relative_url }}" alt="Portrait of {% if site.founder.title and site.founder.title != "" %}{{ site.founder.title }} {% endif %}{{ site.founder.name }}" width="800" height="1000" loading="lazy">
     {% endif %}
     <div class="prose">
       <p class="eyebrow">The founder</p>

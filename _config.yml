@@ -15,8 +15,8 @@ founder:
   title: Dr.
   # Shown under the name on the About page. Leave empty to hide.
   degree: Ed.D. in Educational Leadership
-  # Path to a headshot, e.g. /assets/images/amanda.jpg. Leave empty to hide.
-  photo: ""
+  # Path to a headshot (a 4:5 portrait, about 800 × 1000). Leave empty to hide.
+  photo: /assets/images/amanda-radcliff-smith.jpg
 
 # Public contact address for the Contact page. Leave empty to show the
 # "contact details coming soon" note instead.
