@@ -226,6 +226,10 @@ a:hover {
   color: var(--dusk);
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .hl {
   color: var(--yellow);
 }
